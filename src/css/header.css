@@ -4,7 +4,7 @@
   top: 20px;
   left: 0;
   width: 100%;
-
+  z-index: 10;
 }
 
 .header-container {
@@ -28,12 +28,40 @@
   font-size: 14px;
   letter-spacing: -0.03em;
   color: #1b414b;
+  transition: opacity 250ms ease-in-out;
+}
+
+.header-logo:hover,
+.header-logo:focus-visible {
+  opacity: 0.75;
 }
 
 .mobile-menu-btn {
   display: flex;
   background-color: transparent;
   color: #1b414b;
+  transition: color 250ms ease-in-out;
+}
+
+.mobile-menu-btn:hover,
+.mobile-menu-btn:focus-visible {
+  color: #062730;
+}
+
+.menu-close-btn:hover,
+.menu-close-btn:focus-visible {
+  color: #1b414b;
+}
+
+.mobile-menu-btn:focus-visible,
+.menu-close-btn:focus-visible,
+.mobile-social-link:focus-visible,
+.header-social-link:focus-visible,
+.header-nav-link:focus-visible,
+.mobile-nav-link:focus-visible,
+.header-logo:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
 }
 
 .header-nav,
@@ -56,6 +84,9 @@
   opacity: 0;
   pointer-events: none;
   visibility: hidden;
+  transition:
+    opacity 250ms ease-in-out,
+    visibility 250ms ease-in-out;
 }
 
 .mobile-menu.is-open {
@@ -114,6 +145,11 @@
   background-color: #1b414b;
 }
 
+.mobile-nav-link:hover,
+.mobile-nav-link:focus-visible {
+  background-color: #1b414b;
+}
+
 .mobile-social-list {
   display: flex;
   justify-content: center;
@@ -124,6 +160,12 @@
 .mobile-social-link {
   display: flex;
   color: #fbfbfb;
+  transition: opacity 250ms ease-in-out;
+}
+
+.mobile-social-link:hover,
+.mobile-social-link:focus-visible {
+  opacity: 0.75;
 }
 
 /* Планшетні стилі */
@@ -174,7 +216,7 @@
   }
 
   .header-nav-link:hover,
-  .header-nav-link:focus {
+  .header-nav-link:focus-visible {
     background-color: #1b414b;
   }
 
@@ -191,7 +233,7 @@
     }
   
     .header-social-link:hover,
-    .header-social-link:focus {
+    .header-social-link:focus-visible {
       color: #062730;
     }
   

@@ -38,9 +38,14 @@
 }
 
 .hero-button:hover,
-.hero-button:focus {
+.hero-button:focus-visible {
   color: #1b414b;
   background-color: #fbfbfb;
+}
+
+.hero-button:focus-visible {
+  outline: 2px solid #fbfbfb;
+  outline-offset: 4px;
 }
 
 .hero-button {

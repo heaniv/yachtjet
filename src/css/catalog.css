@@ -28,10 +28,13 @@
   border-radius: 24px;
   background-color: #fbfbfb;
 
-  width: 334px;
+  width: 100%;
+  min-width: 0;
+  flex: 1 1 0;
   height: 478px;
 }
 .catalog-card-img {
+  width: 100%;
   border-radius: 24px;
   margin-bottom: 32px;
 }
@@ -90,8 +93,8 @@
   min-width: 141px;
 
   font-weight: 500;
-  font-size: 18px;
-  line-height: 1.1;
+  font-size: 14px;
+  line-height: 1.29;
   letter-spacing: -0.02em;
   color: #fbfbfb;
   background-color: transparent;
@@ -103,9 +106,9 @@
 
 .catalog-btn:hover,
 .catalog-btn:focus-visible {
-  border-color: #1b414b;
-  color: #fbfbfb;
-  background-color: #1b414b;
+  border-color: #fbfbfb;
+  color: #1b414b;
+  background-color: #fbfbfb;
 }
 
 .catalog-btn:focus-visible {

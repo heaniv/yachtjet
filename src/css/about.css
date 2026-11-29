@@ -19,7 +19,7 @@
 }
 
 .about-item {
-  width: calc((100% - 44px) / 1);
+  width: 100%;
 }
 
 .about-count {
@@ -88,7 +88,7 @@
   }
 
   .about-item {
-    width: calc((100% - 44px) / 2);
+    width: calc((100% - 32px) / 2);
   }
 
   .about-list {
@@ -118,8 +118,17 @@
   }
 
   .about-list {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .about-list {
     column-gap: 44px;
     padding: 90px 50px;
+  }
+
+  .about-item {
+    width: calc((100% - 44px) / 2);
   }
 
   .about-img-wrapper {
