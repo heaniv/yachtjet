@@ -83,7 +83,6 @@
 }
 .catalog-btn {
   display: block;
-  min-width: 179px;
   margin: 0 auto;
   border: 1px solid rgba(251, 251, 251, 0.35);
   border-radius: 15px;
@@ -100,6 +99,23 @@
   transition-property: color, background-color, border-color;
   transition-duration: 250ms;
   transition-timing-function: ease-in-out;
+}
+
+.catalog-btn:hover,
+.catalog-btn:focus-visible {
+  border-color: #1b414b;
+  color: #fbfbfb;
+  background-color: #1b414b;
+}
+
+.catalog-btn:focus-visible {
+  outline: 2px solid #fbfbfb;
+  outline-offset: 4px;
+}
+
+.catalog-btn:active {
+  border-color: #fbfbfb;
+  background-color: transparent;
 }
 
 /* Планшетні стилі */
